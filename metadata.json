@@ -1,0 +1,8 @@
+{
+  "name": "Remix كشري بلال – Koshary Belal",
+  "description": "الموقع الرسمي لمطعم كشري بلال في طهطا، سوهاج — الطعم الأصيل على أصوله مع قائمة طعام تفاعلية ونظام طلبات عبر واتساب ولوحة تحكم متكاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
